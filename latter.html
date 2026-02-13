@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surat Cinta untuk bebe</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div id="hearts"></div>
+
+  <div class="section">
+    <div class="card letter">
+      <h1>Untukmu, bebe 💌</h1>
+      <p>bebe sayang,</p>
+      <p>
+        Terima kasih sudah hadir di hidupku. Kamu bukan hanya pacarku, tapi juga rumah tempat
+        aku merasa tenang.
+      </p>
+      <p>
+        Semoga kita selalu tumbuh bersama, saling menguatkan, dan saling mencintai.
+        Aku akan selalu berusaha menjadi yang terbaik untukmu.
+      </p>
+      <p style="font-weight:bold;">Aku cinta kamu, bebe 💕</p>
+      <a class="btn" href="index.html">⬅ Kembali</a>
+    </div>
+  </div>
+
+  <script>
+    const heartsContainer = document.getElementById('hearts');
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart-float');
+      heart.innerHTML = '💗';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+      heartsContainer.appendChild(heart);
+      setTimeout(() => heart.remove(), 5000);
+    }
+    setInterval(createHeart, 400);
+  </script>
+</body>
+</html>

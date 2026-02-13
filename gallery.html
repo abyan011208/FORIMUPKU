@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Our Gallery 💚</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div id="hearts"></div>
+
+<nav class="navbar">
+  <a href="index.html">🏠 Home</a>
+  <a href="latter.html">💌 Surat Cinta</a>
+  <a href="timeline.html">⏳ Our Story</a>
+  <a href="playlist.html">🎵 Playlist</a>
+  <a href="game.html">🎮 Mini Game</a>
+  <a href="gallery.html">🖼️ Gallery</a>
+</nav>
+
+<div class="section">
+  <h1 style="text-align:center;">🖼️ Our Sweet Gallery</h1>
+
+  <div class="gallery fancy-gallery">
+    <img src="WhatsApp Image 2026-02-10 at 21.17.59.jpeg" onclick="openModal(this.src)">
+    <img src="WhatsApp Image 2026-02-10 at 21.25.20.jpeg" onclick="openModal(this.src)">
+    <img src="PIXECT-20250609161254.jpg" onclick="openModal(this.src)">
+    <img src="PIXECT-20250609161351.jpg" onclick="openModal(this.src)">
+    <img src="PIXECT-20250609161453.jpg" onclick="openModal(this.src)">
+    <img src="WhatsApp Image 2026-02-10 at 17.58.17.jpeg" onclick="openModal(this.src)">
+  </div>
+
+  <div style="text-align:center; margin-top:20px;">
+    <a class="btn" href="index.html">⬅ Kembali</a>
+  </div>
+</div>
+
+<div id="imgModal" class="modal">
+  <span class="close" onclick="closeModal()">&times;</span>
+  <img class="modal-content" id="modalImg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
